@@ -1,0 +1,45 @@
+// 한국어(기본) / English
+window.I18N = {
+  ko: {
+    appName: "데스크 레이서", tagline: "Google AI Studio · Gemini로 만든 책상 위 미니카 레이싱", apiKey: "API 키",
+    courses: "코스 선택", best: "최고 기록", noBest: "기록 없음",
+    designer: "AI 코스 디자이너", designerHelp: "원하는 코스를 말로 설명하면 Gemini가 트랙 좌표와 책상 소품 배치를 JSON으로 설계합니다.",
+    designPh: "예: 머그컵을 크게 한 바퀴 돌고 책 사이를 지그재그로 빠지는 테크니컬 코스",
+    design: "코스 만들기", designing: "Gemini가 코스를 설계하는 중…",
+    commentary: "AI 레이스 해설", commentaryEmpty: "3랩을 완주하면 Gemini 해설자가 내 주행을 분석해 줍니다.",
+    commentating: "해설자가 리플레이를 보는 중…", recomment: "해설 다시 받기",
+    lap: "랩", time: "시간", lastLap: "지난 랩", bestLap: "베스트 랩", speed: "km/h",
+    start: "레이스 시작", restart: "다시 시작", autopilot: "자동 주행 데모", stopAuto: "직접 운전",
+    controls: "←→ 또는 A/D 조향 · ↑ 또는 W 가속 · ↓ 또는 S 브레이크 · R 재시작",
+    ready: "준비", go: "출발!", finish: "완주!", offtrack: "트랙 이탈!", newBest: "신기록!",
+    totalTime: "총 시간", offCount: "이탈", hits: "충돌", topSpeed: "최고 속도",
+    foot: "API 키와 기록은 이 브라우저(localStorage)에만 저장되며 Google Gemini API 외 어디에도 전송되지 않습니다.",
+    keyTitle: "Gemini API 키 설정", keyHelp: "Google AI Studio(aistudio.google.com) → Get API key에서 무료로 발급받을 수 있습니다.",
+    model: "모델", cancel: "취소", save: "저장", saved: "저장되었습니다",
+    needKey: "먼저 Gemini API 키를 설정하세요 (?demo 로 키 없이 체험 가능)", fail: "실패",
+    demoTag: "데모", aiTag: "AI 생성", demoDesigned: "데모: 미리 생성된 AI 코스를 불러왔습니다", designed: "새 코스가 추가되었습니다",
+    del: "삭제", demoMode: "데모 모드 — API 키 없이 미리 생성된 AI 결과로 체험 중",
+    lang: "Korean"
+  },
+  en: {
+    appName: "Desk Racer", tagline: "A tabletop mini-car racer built with Google AI Studio · Gemini", apiKey: "API Key",
+    courses: "Courses", best: "Best", noBest: "No time yet",
+    designer: "AI Course Designer", designerHelp: "Describe a course in plain words and Gemini designs track points and desk props as JSON.",
+    designPh: "e.g. a technical course that loops wide around the mug and zigzags between the books",
+    design: "Build course", designing: "Gemini is designing your course…",
+    commentary: "AI Race Commentary", commentaryEmpty: "Finish 3 laps and the Gemini commentator will analyze your drive.",
+    commentating: "The commentator is watching the replay…", recomment: "Get new commentary",
+    lap: "Lap", time: "Time", lastLap: "Last", bestLap: "Best lap", speed: "km/h",
+    start: "Start race", restart: "Restart", autopilot: "Autopilot demo", stopAuto: "Drive myself",
+    controls: "←→ or A/D steer · ↑ or W throttle · ↓ or S brake · R restart",
+    ready: "Ready", go: "GO!", finish: "Finish!", offtrack: "Off track!", newBest: "New record!",
+    totalTime: "Total", offCount: "Off-track", hits: "Hits", topSpeed: "Top speed",
+    foot: "Your API key and records are stored only in this browser (localStorage) and sent nowhere except the Google Gemini API.",
+    keyTitle: "Gemini API key", keyHelp: "Get a free key at Google AI Studio (aistudio.google.com) → Get API key.",
+    model: "Model", cancel: "Cancel", save: "Save", saved: "Saved",
+    needKey: "Set your Gemini API key first (or try ?demo without a key)", fail: "Failed",
+    demoTag: "demo", aiTag: "AI", demoDesigned: "Demo: loaded a pre-generated AI course", designed: "New course added",
+    del: "Delete", demoMode: "Demo mode — using pre-generated AI results, no API key needed",
+    lang: "English"
+  }
+};

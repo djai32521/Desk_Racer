@@ -1,0 +1,52 @@
+:root{--bg:#f7f3ee;--card:#fff;--ink:#1f1a17;--mut:#6b625b;--line:#e7dfd6;--acc:#c2410c;--acc2:#ffedd5;--r:16px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 "Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif}
+.top{display:flex;justify-content:space-between;align-items:center;padding:12px 24px;background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.brand{display:flex;gap:12px;align-items:center}.brand .logo{font-size:28px}.brand b{display:block;font-size:17px}.brand small{color:var(--mut)}
+.tools{display:flex;gap:8px}
+.demobar{background:#fef3c7;color:#92400e;text-align:center;font-size:13px;padding:6px 12px;border-bottom:1px solid #fde68a}
+.layout{max-width:1400px;margin:0 auto;padding:18px 24px;display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:18px}
+.game{position:relative;aspect-ratio:16/10;border-radius:var(--r);overflow:hidden;background:#2a1d14;box-shadow:0 10px 30px rgba(60,30,10,.18)}
+.game canvas.gl{position:absolute;inset:0;width:100%!important;height:100%!important;display:block}
+.hud{position:absolute;left:12px;top:12px;display:flex;gap:8px;z-index:2;flex-wrap:wrap}
+.hbox{background:rgba(20,14,10,.62);backdrop-filter:blur(6px);color:#fff;border-radius:12px;padding:6px 12px;min-width:86px}
+.hbox span{display:block;font-size:11px;opacity:.7;letter-spacing:.04em}.hbox b{font:700 19px/1.2 ui-monospace,Consolas,monospace}
+.mini{position:absolute;right:12px;top:12px;width:180px;height:auto;z-index:2;background:rgba(20,14,10,.55);border-radius:12px}
+.speedo{position:absolute;right:16px;bottom:14px;z-index:2;color:#fff;text-align:right;text-shadow:0 2px 8px rgba(0,0,0,.5)}
+.speedo b{font:800 46px/1 ui-monospace,Consolas,monospace;display:block}.speedo span{font-size:13px;opacity:.85}
+.banner{position:absolute;left:50%;top:40%;transform:translate(-50%,-50%) scale(.9);z-index:3;color:#fff;font-weight:900;font-size:clamp(28px,6vw,64px);letter-spacing:-.02em;text-shadow:0 4px 20px rgba(0,0,0,.55);opacity:0;transition:.25s;pointer-events:none;text-align:center;white-space:nowrap}
+.banner.on{opacity:1;transform:translate(-50%,-50%) scale(1)}.banner small{display:block;font-size:.38em;font-weight:700;opacity:.9}
+.touch{display:none}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-top:12px}
+.side .card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px;margin-bottom:14px}
+.card h3{margin:0 0 10px;font-size:16px}
+.head{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px}.head h3{margin:0}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.row.end{justify-content:flex-end;margin-top:8px}
+button,select,input,textarea{font:inherit}
+button{border-radius:10px;padding:9px 16px;border:1px solid var(--line);background:#fff;cursor:pointer;font-weight:600;color:var(--ink)}
+button.primary{background:var(--acc);color:#fff;border-color:var(--acc)}button.primary:hover{filter:brightness(1.08)}
+button.ghost:hover{background:#faf5f0}button.sm{padding:6px 12px;font-size:13px}button:disabled{opacity:.5;cursor:wait}
+textarea{width:100%;border:1px solid var(--line);border-radius:10px;padding:10px;resize:vertical;background:#fffdfb}
+.courses{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.courses li{border:1px solid var(--line);border-radius:12px;padding:10px 12px;cursor:pointer;display:grid;grid-template-columns:54px 1fr auto;gap:10px;align-items:center;transition:.15s}
+.courses li:hover{border-color:#f0b48c}.courses li.on{border-color:var(--acc);background:var(--acc2)}
+.courses svg{width:54px;height:34px}.courses b{display:block;font-size:14px}.courses small{color:var(--mut);font-size:12px;display:block;line-height:1.35}
+.courses .t{font:600 12px ui-monospace,Consolas,monospace;color:var(--acc);text-align:right}
+.tag{display:inline-block;font-size:10px;font-weight:700;background:#7c3aed;color:#fff;border-radius:6px;padding:1px 6px;margin-left:6px;vertical-align:2px}
+.courses .x{border:none;background:none;color:#a8a29e;padding:0 0 0 6px;font-size:12px}
+.small{font-size:13px}.muted{color:var(--mut)}
+.comment{white-space:pre-line;line-height:1.7;font-size:14px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-bottom:10px}.stats:empty{display:none}
+.stats div{background:#faf5f0;border-radius:10px;padding:6px 8px}.stats span{display:block;font-size:11px;color:var(--mut)}.stats b{font:700 14px ui-monospace,Consolas,monospace}
+footer{max-width:1400px;margin:0 auto;padding:6px 24px 40px;color:var(--mut);font-size:13px;display:flex;justify-content:space-between;gap:16px}
+footer a{color:var(--acc)}
+dialog{border:none;border-radius:var(--r);padding:24px;width:min(440px,92vw);box-shadow:0 20px 60px rgba(0,0,0,.2)}
+dialog::backdrop{background:rgba(15,23,42,.4)}dialog h3{margin-top:0}
+dialog label{display:block;margin:12px 0;font-weight:600;font-size:14px}dialog input{display:block;width:100%;margin-top:6px;padding:10px;border:1px solid var(--line);border-radius:10px}
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:#1f1a17;color:#fff;padding:10px 18px;border-radius:999px;opacity:0;transition:.25s;pointer-events:none;font-size:14px;z-index:20}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+@media (max-width:980px){.layout{grid-template-columns:1fr;padding:12px}.game{aspect-ratio:4/5}.mini{width:120px;top:64px}.speedo{bottom:auto;top:66px;left:14px;right:auto;text-align:left}.hbox{min-width:0;padding:4px 9px}.hbox b{font-size:15px}.speedo b{font-size:34px}
+  .touch{display:grid;grid-template-columns:64px 64px 1fr 64px 64px;gap:8px;position:absolute;left:10px;right:10px;bottom:70px;z-index:3}
+  .touch button{height:60px;border-radius:16px;background:rgba(255,255,255,.22);border:1px solid rgba(255,255,255,.4);color:#fff;font-size:22px;backdrop-filter:blur(4px);touch-action:none;user-select:none;-webkit-user-select:none}
+  .touch .gas{background:rgba(194,65,12,.7)}
+  .brand small{display:none}footer{flex-direction:column}.top{padding:10px 14px}}
