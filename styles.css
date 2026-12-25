@@ -50,3 +50,10 @@ dialog label{display:block;margin:12px 0;font-weight:600;font-size:14px}dialog i
   .touch button{height:60px;border-radius:16px;background:rgba(255,255,255,.22);border:1px solid rgba(255,255,255,.4);color:#fff;font-size:22px;backdrop-filter:blur(4px);touch-action:none;user-select:none;-webkit-user-select:none}
   .touch .gas{background:rgba(194,65,12,.7)}
   .brand small{display:none}footer{flex-direction:column}.top{padding:10px 14px}}
+/* 휴대폰 가로: 게임과 터치 버튼이 한 화면에 들어오게 */
+@media (orientation:landscape) and (max-height:500px) and (max-width:980px){
+  .top{position:static;padding:3px 10px}.brand small,.demobar{display:none}.tools button{padding:5px 10px}
+  .layout{padding:4px 8px}.stage{position:relative}.game{aspect-ratio:auto;height:calc(100svh - 54px);min-height:0}
+  .mini{width:92px;top:10px}.touch{bottom:14px}
+  .bar{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);margin:0;z-index:3}.bar small{display:none}.bar .row{flex-wrap:nowrap}.bar button{white-space:nowrap}
+}
